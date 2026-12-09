@@ -101,3 +101,34 @@ body.dark .post-svg .t-red    { fill: #ef7d4f; fill-opacity: .16; }
 .post-svg .st-glyph-na { fill: var(--secondary); font-weight: 800; }
 body.dark .post-svg .st-yes { fill: #4fc26b; }
 body.dark .post-svg .st-mid { fill: #e0ac2b; }
+
+/* Color classes for generated diagrams that also carry literal fill/stroke
+   attributes (kept as the fallback for feeds and share images). Blue/orange
+   stay as the two accent families; dark mode lifts them for contrast. */
+.post-svg .k-fg     { fill: var(--primary); }
+.post-svg .k-fg2    { fill: var(--secondary); }
+.post-svg .k-bg     { fill: var(--entry); }
+.post-svg .k-muted  { fill: var(--code-bg); }
+.post-svg .k-gray   { fill: #a9a9b2; }
+.post-svg .k-blue   { fill: #1f5fbf; }
+.post-svg .k-orange { fill: #d26f00; }
+.post-svg .k-btint  { fill: #e8eefb; }
+.post-svg .k-otint  { fill: #fdf0e3; }
+.post-svg .k-halo   { stroke: var(--entry); }
+.post-svg .ks-fg    { stroke: var(--primary); }
+.post-svg .ks-fg2   { stroke: var(--secondary); }
+.post-svg .ks-line  { stroke: #d9d9de; }
+.post-svg .ks-mid   { stroke: #9a9a9a; }
+.post-svg .ks-gray  { stroke: #a9a9b2; }
+.post-svg .ks-blue  { stroke: #1f5fbf; }
+.post-svg .ks-orange { stroke: #d26f00; }
+body.dark .post-svg .k-gray   { fill: #6f737c; }
+body.dark .post-svg .k-blue   { fill: #6d9fff; }
+body.dark .post-svg .k-orange { fill: #f0a040; }
+body.dark .post-svg .k-btint  { fill: #6d9fff; fill-opacity: .16; }
+body.dark .post-svg .k-otint  { fill: #f0a040; fill-opacity: .16; }
+body.dark .post-svg .ks-line  { stroke: #4a4c52; }
+body.dark .post-svg .ks-mid   { stroke: #7a7e86; }
+body.dark .post-svg .ks-gray  { stroke: #6f737c; }
+body.dark .post-svg .ks-blue  { stroke: #6d9fff; }
+body.dark .post-svg .ks-orange { stroke: #f0a040; }
