@@ -2,8 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://sunghyunjun.github.io/en/tags/agentic-engineering/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/tags/agentic-engineering/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/tags/agentic-engineering/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/posts/2026-12-09-agentic-engineering-in-a-live-repo/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/"
+                />
+  </url><url>
     <loc>https://sunghyunjun.github.io/en/categories/</loc>
-    <lastmod>2026-11-11T11:39:38+09:00</lastmod>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ko-kr"
@@ -13,6 +39,97 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://sunghyunjun.github.io/en/categories/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/tags/ci/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/tags/ci/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/tags/ci/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/tags/code-review/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/tags/code-review/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/tags/code-review/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/tags/coding-agents/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/tags/coding-agents/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/tags/coding-agents/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/categories/engineering/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/categories/engineering/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/categories/engineering/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/posts/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/posts/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/tags/</loc>
+    <lastmod>2026-12-10T00:07:59+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/tags/"
                 />
   </url><url>
     <loc>https://sunghyunjun.github.io/en/posts/2026-10-04-pd-disaggregation-over-tcp/</loc>
@@ -70,19 +187,6 @@
                 href="https://sunghyunjun.github.io/en/tags/disaggregation/"
                 />
   </url><url>
-    <loc>https://sunghyunjun.github.io/en/categories/engineering/</loc>
-    <lastmod>2026-11-11T11:39:38+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ko-kr"
-                href="https://sunghyunjun.github.io/categories/engineering/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://sunghyunjun.github.io/en/categories/engineering/"
-                />
-  </url><url>
     <loc>https://sunghyunjun.github.io/en/tags/inference/</loc>
     <lastmod>2026-11-11T11:39:38+09:00</lastmod>
     <xhtml:link
@@ -112,19 +216,6 @@
     <loc>https://sunghyunjun.github.io/en/papers/</loc>
     <lastmod>2026-11-11T11:39:38+09:00</lastmod>
   </url><url>
-    <loc>https://sunghyunjun.github.io/en/posts/</loc>
-    <lastmod>2026-11-11T11:39:38+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ko-kr"
-                href="https://sunghyunjun.github.io/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://sunghyunjun.github.io/en/posts/"
-                />
-  </url><url>
     <loc>https://sunghyunjun.github.io/en/tags/pytorch/</loc>
     <lastmod>2026-10-05T20:29:24+09:00</lastmod>
     <xhtml:link
@@ -149,32 +240,6 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://sunghyunjun.github.io/en/tags/serving/"
-                />
-  </url><url>
-    <loc>https://sunghyunjun.github.io/en/</loc>
-    <lastmod>2026-11-11T11:39:38+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ko-kr"
-                href="https://sunghyunjun.github.io/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://sunghyunjun.github.io/en/"
-                />
-  </url><url>
-    <loc>https://sunghyunjun.github.io/en/tags/</loc>
-    <lastmod>2026-11-11T11:39:38+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ko-kr"
-                href="https://sunghyunjun.github.io/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://sunghyunjun.github.io/en/tags/"
                 />
   </url><url>
     <loc>https://sunghyunjun.github.io/en/tags/tensorrt/</loc>

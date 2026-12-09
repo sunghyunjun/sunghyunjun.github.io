@@ -4,10 +4,38 @@
     <title>Tags on Sunghyun Jun</title>
     <link>https://sunghyunjun.github.io/en/tags/</link>
     <description>Recent content in Tags on Sunghyun Jun</description>
-    <generator>Hugo -- 0.169.0</generator>
+    <generator>Hugo -- 0.172.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 11 Nov 2026 11:39:38 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:07:59 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/en/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Agentic Engineering</title>
+      <link>https://sunghyunjun.github.io/en/tags/agentic-engineering/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/tags/agentic-engineering/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CI</title>
+      <link>https://sunghyunjun.github.io/en/tags/ci/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/tags/ci/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Code Review</title>
+      <link>https://sunghyunjun.github.io/en/tags/code-review/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/tags/code-review/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Coding Agents</title>
+      <link>https://sunghyunjun.github.io/en/tags/coding-agents/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/tags/coding-agents/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Compiler</title>
       <link>https://sunghyunjun.github.io/en/tags/compiler/</link>

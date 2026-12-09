@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Code Review on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/tags/code-review/</link>
+    <description>Recent content in Code Review on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 10 Dec 2026 00:07:59 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/tags/code-review/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>운영 중인 서비스 레포에 에이전틱 엔지니어링을 단계적으로 도입하기</title>
+      <link>https://sunghyunjun.github.io/posts/2026-12-09-agentic-engineering-in-a-live-repo/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/posts/2026-12-09-agentic-engineering-in-a-live-repo/</guid>
+      <description>서비스 운영 안정성과 배포 일정을 지키면서 에이전틱 엔지니어링을 단계적으로 적용한 경험을 공유합니다. 운영 복잡도가 높은 서비스 레포에서 리스크를 관리하며 개선하는 방법과 그 과정에서 만든 자기검증 리뷰를 다룹니다.</description>
+    </item>
+  </channel>
+</rss>

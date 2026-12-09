@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="k-orange" d="M0 0L10 5L0 10z" fill="#d26f00"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="k-blue" d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+</defs>
+<g font-size="14">
+<rect class="k-bg ks-mid" x="20" y="20" width="220" height="58" fill="#ffffff" stroke="#9a9a9a"/>
+<text class="k-fg" x="34" y="44" font-weight="600" fill="#222">① Guard warning</text><text class="k-fg2" x="34" y="65" fill="#555">"This function does too much"</text>
+<rect class="k-bg ks-mid" x="320" y="20" width="220" height="58" fill="#ffffff" stroke="#9a9a9a"/>
+<text class="k-fg" x="334" y="44" font-weight="600" fill="#222">② Warning hint</text><text class="k-fg2" x="334" y="65" fill="#555">"If unavoidable, add an exception"</text>
+<rect class="k-bg ks-mid" x="320" y="132" width="220" height="58" fill="#ffffff" stroke="#9a9a9a"/>
+<text class="k-fg" x="334" y="156" font-weight="600" fill="#222">③ Agent</text><text class="k-fg2" x="334" y="177" fill="#555">Adds an exception with a reason</text>
+<rect class="k-bg ks-mid" x="20" y="132" width="220" height="58" fill="#ffffff" stroke="#9a9a9a"/>
+<text class="k-fg" x="34" y="156" font-weight="600" fill="#222">④ Warning cleared</text><text class="k-fg2" x="34" y="177" fill="#555">Merged with one more exception</text>
+</g>
+<g class="ks-orange" stroke="#d26f00" stroke-width="2" fill="none" stroke-dasharray="7 4" marker-end="url(#ao)">
+<path d="M240 49 L316 49"/><path d="M430 78 L430 128"/><path d="M320 161 L244 161"/><path d="M130 132 L130 82"/>
+</g>
+</svg>

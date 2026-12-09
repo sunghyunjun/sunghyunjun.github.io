@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Code Review on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/en/tags/code-review/</link>
+    <description>Recent content in Code Review on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 00:07:59 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/en/tags/code-review/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bringing Agentic Engineering into a Live Service Repo, Step by Step</title>
+      <link>https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/</guid>
+      <description>How we introduced agentic engineering into a running service repo in stages while keeping the service stable and releases on schedule, and the self-verifying review we built along the way.</description>
+    </item>
+  </channel>
+</rss>
