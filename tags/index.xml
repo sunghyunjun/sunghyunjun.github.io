@@ -6,8 +6,71 @@
     <description>Recent content in Tags on Sunghyun Jun</description>
     <generator>Hugo -- 0.172.0</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:07:59 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AVX-512</title>
+      <link>https://sunghyunjun.github.io/tags/avx-512/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/avx-512/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bf16</title>
+      <link>https://sunghyunjun.github.io/tags/bf16/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/bf16/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Coding Agent</title>
+      <link>https://sunghyunjun.github.io/tags/coding-agent/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/coding-agent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Competition</title>
+      <link>https://sunghyunjun.github.io/tags/competition/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/competition/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CPU</title>
+      <link>https://sunghyunjun.github.io/tags/cpu/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/cpu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Inference</title>
+      <link>https://sunghyunjun.github.io/tags/inference/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/inference/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Knowledge Distillation</title>
+      <link>https://sunghyunjun.github.io/tags/knowledge-distillation/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/knowledge-distillation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Machine Learning</title>
+      <link>https://sunghyunjun.github.io/tags/machine-learning/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/machine-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Time Series</title>
+      <link>https://sunghyunjun.github.io/tags/time-series/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/tags/time-series/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Agentic Engineering</title>
       <link>https://sunghyunjun.github.io/tags/agentic-engineering/</link>
@@ -55,13 +118,6 @@
       <link>https://sunghyunjun.github.io/tags/disaggregation/</link>
       <pubDate>Sun, 04 Oct 2026 00:00:00 +0900</pubDate>
       <guid>https://sunghyunjun.github.io/tags/disaggregation/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Inference</title>
-      <link>https://sunghyunjun.github.io/tags/inference/</link>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 +0900</pubDate>
-      <guid>https://sunghyunjun.github.io/tags/inference/</guid>
       <description></description>
     </item>
     <item>

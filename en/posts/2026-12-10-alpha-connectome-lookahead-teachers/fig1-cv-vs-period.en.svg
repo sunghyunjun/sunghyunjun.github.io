@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-validation scores folds within the training data. The cross-period check scores halves A and B of the later validation data with the 5 fold models trained on training data.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">Cross-validation scores within one period; the cross-period check scores the later one</text>
+<text x="40" y="62" text-anchor="start" class="lbl" font-size="12.5" font-weight="600">Training data (earlier period)</text>
+<text x="470" y="62" text-anchor="start" class="lbl" font-size="12.5" font-weight="600">Validation data (later period)</text>
+<rect x="40" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="78" y="94" text-anchor="middle" class="lbl" font-size="12.5">Fold 1</text>
+<rect x="120" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="158" y="94" text-anchor="middle" class="lbl" font-size="12.5">Fold 2</text>
+<rect x="200" y="72" width="76" height="34" rx="4" class="k-blue" fill="#1f5fbf"/>
+<text x="238" y="94" text-anchor="middle" class="k-bg" font-size="12.5" fill="#fff">Fold 3</text>
+<rect x="280" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="318" y="94" text-anchor="middle" class="lbl" font-size="12.5">Fold 4</text>
+<rect x="360" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="398" y="94" text-anchor="middle" class="lbl" font-size="12.5">Fold 5</text>
+<rect x="470" y="72" width="104" height="34" rx="4" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="522" y="94" text-anchor="middle" class="lbl" font-size="12.5">Half A</text>
+<rect x="580" y="72" width="104" height="34" rx="4" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="632" y="94" text-anchor="middle" class="lbl" font-size="12.5">Half B</text>
+<path d="M453 52 L453 116" class="ks-mid" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+<path d="M40 118 L40 126 L436 126 L436 118" class="ks-blue" stroke="#1f5fbf" stroke-width="2" fill="none"/>
+<text x="40" y="146" text-anchor="start" class="k-blue" font-size="12.5" fill="#1f5fbf">Cross-validation: train without one fold, score on that fold (e.g. the dark fold 3)</text>
+<path d="M238 156 L238 176 L629 176 L629 114" class="ks-orange" stroke="#d26f00" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+<path d="M629 110 l-5 9 l10 0 z" class="k-orange" fill="#d26f00"/>
+<text x="40" y="200" text-anchor="start" class="k-orange" font-size="12.5" fill="#d26f00">Cross-period check: the 5 fold models, trained on training data only, score halves A and B separately</text>
+<text x="40" y="238" text-anchor="start" class="lbl-sub" font-size="12.5">A classifier separates the two periods with AUC 0.995.</text>
+<text x="40" y="258" text-anchor="start" class="lbl-sub" font-size="12.5">In early experiments, gains measured by cross-validation were about twice the cross-period gains.</text>
+<text x="40" y="278" text-anchor="start" class="lbl-sub" font-size="12.5">So a change was adopted only if its cross-period gain passed the threshold and neither A nor B got worse.</text>
+</svg>

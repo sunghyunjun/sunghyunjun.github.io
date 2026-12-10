@@ -1,0 +1,33 @@
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="같은 모델 묶음에서 numba 49분 37초가 C 커널 41분 22초로, 두 모델 묶음에서 C 커널 1판 52분 26초가 2판 37분 56초로 줄었고, 최종 제출은 48분 51초였다.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">제출 실행 시간 (채점 서버, 제한 60분)</text>
+<path d="M210.0 50 L210.0 330" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="210.0" y="348" text-anchor="middle" class="lbl-sub" font-size="11.5">0분</text>
+<path d="M320.0 50 L320.0 330" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="320.0" y="348" text-anchor="middle" class="lbl-sub" font-size="11.5">15분</text>
+<path d="M430.0 50 L430.0 330" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="430.0" y="348" text-anchor="middle" class="lbl-sub" font-size="11.5">30분</text>
+<path d="M540.0 50 L540.0 330" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="540.0" y="348" text-anchor="middle" class="lbl-sub" font-size="11.5">45분</text>
+<path d="M650.0 50 L650.0 330" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="650.0" y="348" text-anchor="middle" class="lbl-sub" font-size="11.5">60분</text>
+<path d="M650.0 46 L650.0 334" class="ks-fg" stroke="#222" stroke-width="1.6" stroke-dasharray="5 3" fill="none"/>
+<text x="646.0" y="44" text-anchor="end" class="lbl" font-size="12">제한</text>
+<text x="24" y="76" text-anchor="start" class="lbl" font-size="13" font-weight="600">같은 모델 묶음 A</text>
+<text x="200" y="100" text-anchor="end" class="lbl-sub" font-size="12.5">numba</text>
+<rect x="210" y="86" width="363.9" height="20" class="k-blue" fill="#1f5fbf"/>
+<text x="579.8555555555556" y="101" text-anchor="start" class="lbl" font-size="12">49분 37초</text>
+<text x="200" y="128" text-anchor="end" class="lbl-sub" font-size="12.5">C 커널 1판</text>
+<rect x="210" y="114" width="303.4" height="20" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.6"/>
+<text x="519.3555555555556" y="129" text-anchor="start" class="lbl" font-size="12">41분 22초 (0.83배)</text>
+<text x="24" y="168" text-anchor="start" class="lbl" font-size="13" font-weight="600">두 모델 묶음 B</text>
+<text x="200" y="192" text-anchor="end" class="lbl-sub" font-size="12.5">C 커널 1판</text>
+<rect x="210" y="178" width="384.5" height="20" class="k-blue" fill="#1f5fbf"/>
+<text x="588.5111111111111" y="193" text-anchor="end" class="k-bg" font-size="12" fill="#fff">52분 26초</text>
+<text x="200" y="220" text-anchor="end" class="lbl-sub" font-size="12.5">C 커널 2판</text>
+<rect x="210" y="206" width="278.2" height="20" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.6"/>
+<text x="494.17777777777775" y="221" text-anchor="start" class="lbl" font-size="12">37분 56초 (0.72배)</text>
+<text x="24" y="260" text-anchor="start" class="lbl" font-size="13" font-weight="600">최종 제출</text>
+<text x="200" y="284" text-anchor="end" class="lbl-sub" font-size="12.5">C 커널 2판</text>
+<rect x="210" y="270" width="358.2" height="20" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.6"/>
+<text x="574.2333333333333" y="285" text-anchor="start" class="lbl" font-size="12">48분 51초</text>
+</svg>

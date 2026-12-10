@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="학습 데이터 안의 폴드끼리 평가하는 교차검증과, 학습 데이터로 학습한 폴드 모델 5개로 뒤 기간의 검증 데이터 절반 A와 B를 평가하는 기간 간 검사를 비교한 그림.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">교차검증은 같은 기간 안에서, 기간 간 검사는 뒤 기간에서 잽니다</text>
+<text x="40" y="62" text-anchor="start" class="lbl" font-size="12.5" font-weight="600">학습 데이터 (앞 기간)</text>
+<text x="470" y="62" text-anchor="start" class="lbl" font-size="12.5" font-weight="600">검증 데이터 (뒤 기간)</text>
+<rect x="40" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="78" y="94" text-anchor="middle" class="lbl" font-size="12.5">폴드 1</text>
+<rect x="120" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="158" y="94" text-anchor="middle" class="lbl" font-size="12.5">폴드 2</text>
+<rect x="200" y="72" width="76" height="34" rx="4" class="k-blue" fill="#1f5fbf"/>
+<text x="238" y="94" text-anchor="middle" class="k-bg" font-size="12.5" fill="#fff">폴드 3</text>
+<rect x="280" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="318" y="94" text-anchor="middle" class="lbl" font-size="12.5">폴드 4</text>
+<rect x="360" y="72" width="76" height="34" rx="4" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="398" y="94" text-anchor="middle" class="lbl" font-size="12.5">폴드 5</text>
+<rect x="470" y="72" width="104" height="34" rx="4" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="522" y="94" text-anchor="middle" class="lbl" font-size="12.5">절반 A</text>
+<rect x="580" y="72" width="104" height="34" rx="4" class="k-otint ks-orange" fill="#fdf0e3" stroke="#d26f00" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="632" y="94" text-anchor="middle" class="lbl" font-size="12.5">절반 B</text>
+<path d="M453 52 L453 116" class="ks-mid" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+<path d="M40 118 L40 126 L436 126 L436 118" class="ks-blue" stroke="#1f5fbf" stroke-width="2" fill="none"/>
+<text x="40" y="146" text-anchor="start" class="k-blue" font-size="12.5" fill="#1f5fbf">교차검증: 폴드 하나를 빼고 학습해 뺀 폴드로 평가 (예: 진한 폴드 3)</text>
+<path d="M238 156 L238 176 L629 176 L629 114" class="ks-orange" stroke="#d26f00" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+<path d="M629 110 l-5 9 l10 0 z" class="k-orange" fill="#d26f00"/>
+<text x="40" y="200" text-anchor="start" class="k-orange" font-size="12.5" fill="#d26f00">기간 간 검사: 학습 데이터로만 학습한 폴드 모델 5개로 절반 A와 B를 각각 평가</text>
+<text x="40" y="238" text-anchor="start" class="lbl-sub" font-size="12.5">두 기간은 분류기로 AUC 0.995까지 구분됩니다.</text>
+<text x="40" y="258" text-anchor="start" class="lbl-sub" font-size="12.5">초기 실험에서 교차검증으로 잰 이득은 기간 간 검사로 잰 이득의 약 두 배였습니다.</text>
+<text x="40" y="278" text-anchor="start" class="lbl-sub" font-size="12.5">그래서 기간 간 검사의 이득이 기준을 넘고 A와 B 모두 손해가 없는 변경만 채택했습니다.</text>
+</svg>

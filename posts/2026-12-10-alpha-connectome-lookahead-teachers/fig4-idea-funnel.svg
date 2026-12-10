@@ -1,0 +1,13 @@
+<svg viewBox="0 0 720 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="언어 모델이 28회에 걸쳐 약 460개를 제안했고, 약 30%를 시험해 10개를 제출에 반영했다.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">언어 모델이 낸 아이디어와 실제로 남은 것 (28회)</text>
+<text x="178" y="75" text-anchor="end" class="lbl" font-size="13" font-weight="600">제안</text>
+<rect x="190" y="56" width="450.0" height="28" class="k-blue" fill="#1f5fbf"/>
+<text x="632.0" y="75" text-anchor="end" class="k-bg" font-size="12.5" fill="#fff">약 460개</text>
+<text x="178" y="117" text-anchor="end" class="lbl" font-size="13" font-weight="600">시험</text>
+<rect x="190" y="98" width="135.0" height="28" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="333.0" y="117" text-anchor="start" class="lbl" font-size="12.5">약 30%</text>
+<text x="178" y="159" text-anchor="end" class="lbl" font-size="13" font-weight="600">제출에 반영</text>
+<rect x="190" y="140" width="9.8" height="28" class="k-orange" fill="#d26f00"/>
+<text x="207.7826086956522" y="159" text-anchor="start" class="lbl" font-size="12.5">10개</text>
+<text x="24" y="196" text-anchor="start" class="lbl-sub" font-size="12.5">미래 교사는 18회차와 19회차에서 나왔고, Muon 옵티마이저는 어느 목록에도 없었습니다.</text>
+</svg>

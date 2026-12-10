@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Competition on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/tags/competition/</link>
+    <description>Recent content in Competition on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/tags/competition/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>코딩 에이전트로 만든 CPU 추론 커널: 코어 하나에서 60분 안에 순환 신경망 돌리기</title>
+      <link>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-cpu-kernel/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-cpu-kernel/</guid>
+      <description>Alpha Connectome 대회에서 쓴 추론 커널은 모두 코딩 에이전트가 작성했습니다. 느린 커널의 원인 진단부터 AVX-512 C 커널, bf16 두 열 묶음 배치, 제출 코드의 자체 검증까지 에이전트가 한 일을 차례로 정리합니다.</description>
+    </item>
+    <item>
+      <title>미래를 보는 교사와 기간이 다른 검증: Alpha Connectome 대회 솔루션</title>
+      <link>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-lookahead-teachers/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-lookahead-teachers/</guid>
+      <description>Wunder Fund Alpha Connectome 대회에 혼자 참가해 1,448팀 중 49위를 한 솔루션을 요약합니다. 학습 때만 미래 10행을 보는 교사로 라벨을 만들었고, 기간이 다른 검증으로 변경을 골랐으며, 공개 점수가 구분하지 못한 두 계열을 함께 최종 제출로 골랐습니다.</description>
+    </item>
+  </channel>
+</rss>

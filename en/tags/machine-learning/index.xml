@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Machine Learning on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/en/tags/machine-learning/</link>
+    <description>Recent content in Machine Learning on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/en/tags/machine-learning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Look-ahead Teachers and a Shifted Validation Period: An Alpha Connectome Solution</title>
+      <link>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-lookahead-teachers/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-lookahead-teachers/</guid>
+      <description>A summary of my solo solution to the Wunder Fund Alpha Connectome challenge, which placed 49th of 1,448 teams. Labels came from a teacher that sees the next 10 rows during training, changes were adopted only if they held on a later period, and the final picks covered two label lineages the public score could not separate.</description>
+    </item>
+  </channel>
+</rss>

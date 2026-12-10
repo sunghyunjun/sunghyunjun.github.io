@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Knowledge Distillation on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/tags/knowledge-distillation/</link>
+    <description>Recent content in Knowledge Distillation on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/tags/knowledge-distillation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미래를 보는 교사와 기간이 다른 검증: Alpha Connectome 대회 솔루션</title>
+      <link>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-lookahead-teachers/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-lookahead-teachers/</guid>
+      <description>Wunder Fund Alpha Connectome 대회에 혼자 참가해 1,448팀 중 49위를 한 솔루션을 요약합니다. 학습 때만 미래 10행을 보는 교사로 라벨을 만들었고, 기간이 다른 검증으로 변경을 골랐으며, 공개 점수가 구분하지 못한 두 계열을 함께 최종 제출로 골랐습니다.</description>
+    </item>
+  </channel>
+</rss>

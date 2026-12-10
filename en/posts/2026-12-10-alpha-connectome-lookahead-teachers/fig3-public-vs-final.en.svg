@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Public scores were nearly equal: AdamW-1 0.66735, Muon 0.66729, AdamW-2 0.66701. In the final ranking Muon scored 0.67783 and both AdamW submissions about 0.6744.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">Two lineages the public score could not separate</text>
+<path d="M130 270.0 L490 270.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="273.99999999999886" text-anchor="end" class="lbl-sub" font-size="11.5">0.668</text>
+<path d="M130 230.0 L490 230.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="233.9999999999989" text-anchor="end" class="lbl-sub" font-size="11.5">0.670</text>
+<path d="M130 190.0 L490 190.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="193.9999999999989" text-anchor="end" class="lbl-sub" font-size="11.5">0.672</text>
+<path d="M130 150.0 L490 150.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="153.9999999999989" text-anchor="end" class="lbl-sub" font-size="11.5">0.674</text>
+<path d="M130 110.0 L490 110.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="113.99999999999889" text-anchor="end" class="lbl-sub" font-size="11.5">0.676</text>
+<path d="M130 70.0 L490 70.0" class="ks-line" stroke="#d9d9de" stroke-width="0.8" fill="none"/>
+<text x="122" y="73.99999999999889" text-anchor="end" class="lbl-sub" font-size="11.5">0.678</text>
+<text x="150" y="326" text-anchor="middle" class="lbl-sub" font-size="12.5">Public leaderboard</text>
+<text x="470" y="326" text-anchor="middle" class="lbl-sub" font-size="12.5">Final ranking</text>
+<path d="M150 283.0 L470 142.0" class="ks-blue" stroke="#1f5fbf" stroke-width="2" fill="none"/>
+<rect x="145" y="277.99999999999966" width="10" height="10" class="k-blue" fill="#1f5fbf"/>
+<rect x="465" y="136.9999999999998" width="10" height="10" class="k-blue" fill="#1f5fbf"/>
+<text x="484" y="133.9999999999998" text-anchor="start" class="k-blue" font-size="13" font-weight="600" fill="#1f5fbf">AdamW-1</text>
+<path d="M150 289.8 L470 142.0" class="ks-blue" stroke="#1f5fbf" stroke-width="2" fill="none"/>
+<rect x="145" y="284.7999999999998" width="10" height="10" class="k-blue" fill="#1f5fbf"/>
+<rect x="465" y="136.9999999999998" width="10" height="10" class="k-blue" fill="#1f5fbf"/>
+<text x="484" y="150.9999999999998" text-anchor="start" class="k-blue" font-size="13" font-weight="600" fill="#1f5fbf">AdamW-2</text>
+<path d="M150 284.2 L470 73.4" class="ks-orange" stroke="#d26f00" stroke-width="2" stroke-dasharray="7 4" fill="none"/>
+<path d="M150 277.1999999999986 L157 284.1999999999986 L150 291.1999999999986 L143 284.1999999999986 Z" class="k-orange" fill="#d26f00"/>
+<path d="M470 66.39999999999895 L477 73.39999999999895 L470 80.39999999999895 L463 73.39999999999895 Z" class="k-orange" fill="#d26f00"/>
+<text x="484" y="77.39999999999895" text-anchor="start" class="k-orange" font-size="13" font-weight="600" fill="#d26f00">Muon</text>
+<text x="138" y="308.99999999999966" text-anchor="end" class="lbl-sub" font-size="12">0.66701~0.66735</text>
+<text x="484" y="95.39999999999895" text-anchor="start" class="lbl-sub" font-size="12">0.67783</text>
+<text x="580" y="145.9999999999998" text-anchor="start" class="lbl-sub" font-size="12">≈ 0.6744</text>
+<rect x="555" y="257" width="10" height="10" class="k-blue" fill="#1f5fbf"/>
+<text x="574" y="266" text-anchor="start" class="lbl" font-size="12.5">AdamW teachers</text>
+<path d="M560 281 L567 288 L560 295 L553 288 Z" class="k-orange" fill="#d26f00"/>
+<text x="574" y="292" text-anchor="start" class="lbl" font-size="12.5">Muon teachers</text>
+</svg>

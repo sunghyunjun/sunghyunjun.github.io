@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>CPU on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/en/tags/cpu/</link>
+    <description>Recent content in CPU on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/en/tags/cpu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A CPU Inference Kernel Built with a Coding Agent: Running RNNs on One Core within 60 Minutes</title>
+      <link>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-cpu-kernel/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-cpu-kernel/</guid>
+      <description>Every inference kernel used in my Alpha Connectome solution was written by a coding agent. This post walks through what the agent did, from diagnosing a slow kernel to an AVX-512 C kernel, a paired bf16 weight layout, and the submission&amp;#39;s self-check.</description>
+    </item>
+  </channel>
+</rss>

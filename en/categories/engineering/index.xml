@@ -6,8 +6,22 @@
     <description>Recent content in Engineering on Sunghyun Jun</description>
     <generator>Hugo -- 0.172.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:07:59 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/en/categories/engineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A CPU Inference Kernel Built with a Coding Agent: Running RNNs on One Core within 60 Minutes</title>
+      <link>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-cpu-kernel/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-cpu-kernel/</guid>
+      <description>Every inference kernel used in my Alpha Connectome solution was written by a coding agent. This post walks through what the agent did, from diagnosing a slow kernel to an AVX-512 C kernel, a paired bf16 weight layout, and the submission&amp;#39;s self-check.</description>
+    </item>
+    <item>
+      <title>Look-ahead Teachers and a Shifted Validation Period: An Alpha Connectome Solution</title>
+      <link>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-lookahead-teachers/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/posts/2026-12-10-alpha-connectome-lookahead-teachers/</guid>
+      <description>A summary of my solo solution to the Wunder Fund Alpha Connectome challenge, which placed 49th of 1,448 teams. Labels came from a teacher that sees the next 10 rows during training, changes were adopted only if they held on a later period, and the final picks covered two label lineages the public score could not separate.</description>
+    </item>
     <item>
       <title>Bringing Agentic Engineering into a Live Service Repo, Step by Step</title>
       <link>https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/</link>

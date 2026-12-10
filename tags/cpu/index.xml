@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>CPU on Sunghyun Jun</title>
+    <link>https://sunghyunjun.github.io/tags/cpu/</link>
+    <description>Recent content in CPU on Sunghyun Jun</description>
+    <generator>Hugo -- 0.172.0</generator>
+    <language>ko-kr</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <atom:link href="https://sunghyunjun.github.io/tags/cpu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>코딩 에이전트로 만든 CPU 추론 커널: 코어 하나에서 60분 안에 순환 신경망 돌리기</title>
+      <link>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-cpu-kernel/</link>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/posts/2026-12-10-alpha-connectome-cpu-kernel/</guid>
+      <description>Alpha Connectome 대회에서 쓴 추론 커널은 모두 코딩 에이전트가 작성했습니다. 느린 커널의 원인 진단부터 AVX-512 C 커널, bf16 두 열 묶음 배치, 제출 코드의 자체 검증까지 에이전트가 한 일을 차례로 정리합니다.</description>
+    </item>
+  </channel>
+</rss>
