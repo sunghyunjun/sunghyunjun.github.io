@@ -1,0 +1,13 @@
+<svg viewBox="0 0 720 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Over 28 rounds language models proposed about 460 ideas; about 30% were tested and 10 were shipped.">
+<text x="24" y="28" text-anchor="start" class="lbl" font-size="15" font-weight="700">Ideas from language models and what survived (28 rounds)</text>
+<text x="178" y="75" text-anchor="end" class="lbl" font-size="13" font-weight="600">Proposed</text>
+<rect x="190" y="56" width="450.0" height="28" class="k-blue" fill="#1f5fbf"/>
+<text x="632.0" y="75" text-anchor="end" class="k-bg" font-size="12.5" fill="#fff">about 460</text>
+<text x="178" y="117" text-anchor="end" class="lbl" font-size="13" font-weight="600">Tested</text>
+<rect x="190" y="98" width="135.0" height="28" class="k-btint ks-blue" fill="#e8eefb" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="333.0" y="117" text-anchor="start" class="lbl" font-size="12.5">about 30%</text>
+<text x="178" y="159" text-anchor="end" class="lbl" font-size="13" font-weight="600">Shipped</text>
+<rect x="190" y="140" width="9.8" height="28" class="k-orange" fill="#d26f00"/>
+<text x="207.7826086956522" y="159" text-anchor="start" class="lbl" font-size="12.5">10</text>
+<text x="24" y="196" text-anchor="start" class="lbl-sub" font-size="12.5">The look-ahead teacher came out of rounds 18 and 19; the Muon optimizer was on no list.</text>
+</svg>
