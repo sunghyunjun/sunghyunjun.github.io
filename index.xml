@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Sunghyun Jun</title>
+    <title>전성현(Sunghyun Jun) · AI 추론 최적화 기록 on Sunghyun Jun</title>
     <link>https://sunghyunjun.github.io/</link>
-    <description>Recent content on Sunghyun Jun</description>
+    <description>Recent content in 전성현(Sunghyun Jun) · AI 추론 최적화 기록 on Sunghyun Jun</description>
     <generator>Hugo -- 0.172.3</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>코딩 에이전트로 만든 CPU 추론 커널: 코어 하나에서 60분 안에 순환 신경망 돌리기</title>

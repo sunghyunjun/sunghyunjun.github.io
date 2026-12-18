@@ -132,19 +132,6 @@
                 href="https://sunghyunjun.github.io/en/posts/"
                 />
   </url><url>
-    <loc>https://sunghyunjun.github.io/en/</loc>
-    <lastmod>2026-12-10T09:46:19+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ko-kr"
-                href="https://sunghyunjun.github.io/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://sunghyunjun.github.io/en/"
-                />
-  </url><url>
     <loc>https://sunghyunjun.github.io/en/tags/</loc>
     <lastmod>2026-12-10T09:46:19+09:00</lastmod>
     <xhtml:link
@@ -487,6 +474,19 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://sunghyunjun.github.io/en/posts/2025-10-19-inference-optimization/"
+                />
+  </url><url>
+    <loc>https://sunghyunjun.github.io/en/</loc>
+    <lastmod>2026-12-18T13:22:30+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ko-kr"
+                href="https://sunghyunjun.github.io/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://sunghyunjun.github.io/en/"
                 />
   </url>
 </urlset>

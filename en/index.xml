@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Sunghyun Jun</title>
+    <title>Sunghyun Jun · Notes on AI Inference Optimization on Sunghyun Jun</title>
     <link>https://sunghyunjun.github.io/en/</link>
-    <description>Recent content on Sunghyun Jun</description>
+    <description>Recent content in Sunghyun Jun · Notes on AI Inference Optimization on Sunghyun Jun</description>
     <generator>Hugo -- 0.172.3</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/en/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>A CPU Inference Kernel Built with a Coding Agent: Running RNNs on One Core within 60 Minutes</title>
