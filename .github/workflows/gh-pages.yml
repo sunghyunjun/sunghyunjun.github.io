@@ -31,3 +31,10 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
+
+      - name: Notify IndexNow
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: |
+          sleep 90  # let GitHub Pages publish the new build first
+          python3 .github/scripts/indexnow.py 3
