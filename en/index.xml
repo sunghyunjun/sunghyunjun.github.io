@@ -4,7 +4,7 @@
     <title>Sunghyun Jun · Notes on AI Inference Optimization on Sunghyun Jun</title>
     <link>https://sunghyunjun.github.io/en/</link>
     <description>Recent content in Sunghyun Jun · Notes on AI Inference Optimization on Sunghyun Jun</description>
-    <generator>Hugo -- 0.172.3</generator>
+    <generator>Hugo -- 0.151.2</generator>
     <language>en-us</language>
     <atom:link href="https://sunghyunjun.github.io/en/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -27,6 +27,13 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
       <guid>https://sunghyunjun.github.io/en/posts/2026-12-09-agentic-engineering-in-a-live-repo/</guid>
       <description>How we introduced agentic engineering into a running service repo in stages while keeping the service stable and releases on schedule, and the self-verifying review we built along the way.</description>
+    </item>
+    <item>
+      <title>Look-ahead Teachers under Period Shift</title>
+      <link>https://sunghyunjun.github.io/en/papers/look-ahead-teachers/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://sunghyunjun.github.io/en/papers/look-ahead-teachers/</guid>
+      <description>A solo, agent-assisted solution to the Wunder Fund Alpha Connectome Challenge.</description>
     </item>
     <item>
       <title>Chunk First: When Does Prefill–Decode Disaggregation Pay Off over TCP?</title>

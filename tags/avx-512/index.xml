@@ -4,9 +4,9 @@
     <title>AVX-512 on Sunghyun Jun</title>
     <link>https://sunghyunjun.github.io/tags/avx-512/</link>
     <description>Recent content in AVX-512 on Sunghyun Jun</description>
-    <generator>Hugo -- 0.172.3</generator>
+    <generator>Hugo -- 0.151.2</generator>
     <language>ko-kr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:46:19 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:03:43 +0900</lastBuildDate>
     <atom:link href="https://sunghyunjun.github.io/tags/avx-512/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>코딩 에이전트로 만든 CPU 추론 커널: 코어 하나에서 60분 안에 순환 신경망 돌리기</title>
