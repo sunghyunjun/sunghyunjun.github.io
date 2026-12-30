@@ -73,5 +73,5 @@ Wunder Fund Alpha Connectome 대회의 채점 서버는 vCPU 하나(AMD EPYC 922
 
 한계도 있습니다. 에이전트의 버그 하나는 제출이 오류로 끝난 뒤에야 드러났습니다. 줄어든 시간 가운데 메모리 읽기와 변환 명령이 각각 얼마를 차지했는지는 따로 재지 않았습니다. EPYC 9224가 지원하는 bf16 내적 명령을 쓴 커널과도 비교하지 않았고, 측정한 서버도 대회 채점 서버 한 종류뿐입니다. 같은 조건에서 다른 방식으로 커널을 짠 결과가 있다면 비교해 보고 싶습니다.
 
-- 기술 보고서: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839)
+- 기술 보고서: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839) · [영문 초록과 PDF](/en/papers/look-ahead-teachers/)
 - 코드: [github.com/sunghyunjun/alpha-connectome-solution](https://github.com/sunghyunjun/alpha-connectome-solution)

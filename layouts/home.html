@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{ $ko := eq .Lang "ko" }}
+{{ $posts := where site.RegularPages "Section" "posts" }}
+{{ $recent := where $posts "File.ContentBaseName" "not in" (slice "2026-10-04-pd-disaggregation-over-tcp" "2026-12-10-alpha-connectome-cpu-kernel") }}
+{{ $pager := .Paginate $recent }}
+<div class="portfolio">
+  {{ if eq $pager.PageNumber 1 }}
+  <header class="intro">
+    <div class="role">ML Systems Engineer</div>
+    <h1>{{ site.Params.homeInfoParams.Title }}</h1>
+    <p>{{ site.Params.homeInfoParams.Content }}</p>
+    {{ partial "research_links.html" . }}
+  </header>
+  <section>
+    <div class="band"><h2>{{ cond $ko "대표 작업" "Selected work" }}</h2>
+    <a href="{{ "papers/" | relLangURL }}">{{ cond $ko "연구 전체" "All research" }} →</a></div>
+    {{ partial "project.html" (dict "id" "chunk" "home" true) }}
+    {{ partial "project.html" (dict "id" "cpu" "home" true) }}
+  </section>
+  {{ end }}
+  <section>
+    <div class="band"><h2>{{ cond $ko "최근 글" "Recent writing" }}</h2>
+    <a href="{{ "posts/" | relLangURL }}">{{ cond $ko "전체 글" "All posts" }} →</a></div>
+    {{ range $pager.Pages }}
+    <a class="writing-row" href="{{ .RelPermalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time><span>{{ .Title }}</span></a>
+    {{ end }}
+    <nav class="pagination">
+      {{ with $pager.Prev }}<a class="prev" href="{{ .URL }}">{{ i18n "prev_page" }}</a>{{ end }}
+      {{ with $pager.Next }}<a class="next" href="{{ .URL }}">{{ i18n "next_page" }}</a>{{ end }}
+    </nav>
+  </section>
+</div>
+{{ end }}

@@ -73,5 +73,5 @@ The agent took on the kernel code, the measurements and the diagnoses; I set the
 
 There are limits. One of the agent's bugs surfaced only after a submission ended in an error. I did not measure how much of the saved time came from memory reads versus conversion instructions. I did not compare against a kernel using the bf16 dot-product instructions the EPYC 9224 supports, and the only server measured was the competition's scoring server. If anyone has written kernels for the same conditions in a different way, I would like to compare.
 
-- Technical report: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839)
+- Technical report: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839) · [Abstract and PDF](/en/papers/look-ahead-teachers/)
 - Code: [github.com/sunghyunjun/alpha-connectome-solution](https://github.com/sunghyunjun/alpha-connectome-solution)

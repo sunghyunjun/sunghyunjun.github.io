@@ -93,5 +93,5 @@ With training and scoring on different periods, two things raised the score. One
 
 There are limits. The final choice was made once, so it is weak evidence that either label lineage is better in general. The competition data cannot be redistributed, so only people who have the data can reproduce the results. If more results with different look-ahead horizons from this competition are published, I would like to compare them.
 
-- Technical report: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839)
+- Technical report: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839) · [Abstract and PDF](/en/papers/look-ahead-teachers/)
 - Code: [github.com/sunghyunjun/alpha-connectome-solution](https://github.com/sunghyunjun/alpha-connectome-solution)

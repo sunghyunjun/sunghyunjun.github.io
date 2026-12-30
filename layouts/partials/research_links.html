@@ -1,0 +1,18 @@
+<div class="work-links">
+  {{- if .IsHome }}
+    {{- range where site.Params.socialIcons "name" "github" }}
+    <a href="{{ .url }}">GitHub</a>
+    {{- end }}
+  {{- end }}
+  <a href="{{ site.Params.scholar }}">Google Scholar</a>
+  {{- if .IsHome }}
+    {{- range where site.Params.socialIcons "name" "kaggle" }}
+    <a href="{{ .url }}">Kaggle</a>
+    {{- end }}
+    {{- range where site.Params.socialIcons "name" "email" }}
+    <a href="{{ .url }}">{{ cond (eq $.Lang "ko") "이메일" "Email" }}</a>
+    {{- end }}
+  {{- else }}
+    <a href="{{ site.Params.orcid }}">ORCID</a>
+  {{- end }}
+</div>

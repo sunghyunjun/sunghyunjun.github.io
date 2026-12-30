@@ -1,0 +1,70 @@
+body.list:has(.portfolio) { background: var(--theme); }
+.portfolio {
+    --link: #1658ab;
+    --line: #dfe3e7;
+    --sub: #555f6c;
+    padding: 14px 0 28px;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+.dark .portfolio { --link: #91c1ff; --line: #40434a; --sub: #b3bbc4; }
+.portfolio h1, .portfolio h2, .portfolio h3 {
+    line-height: 1.36;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+}
+.portfolio h1 { font-size: clamp(30px, 5vw, 39px); }
+.portfolio h2 { font-size: 21px; }
+.portfolio h3 { font-size: 20px; }
+.portfolio p { color: var(--sub); font-size: 16px; line-height: 1.7; margin-top: 6px; }
+.portfolio .intro p { font-size: 17px; margin-top: 10px; }
+.portfolio .role { color: var(--link); font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.portfolio a:hover, .portfolio a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.work-links, .portfolio .band {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 19px;
+    margin-top: 10px;
+}
+.work-links a, .portfolio .band a, .work aside a {
+    color: var(--link);
+    font-size: 14px;
+    font-weight: 550;
+}
+.portfolio .band {
+    margin-top: 32px;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--primary);
+    padding-bottom: 10px;
+}
+.work { padding: 19px 0; border-bottom: 1px solid var(--line); }
+.work-meta, .writing-row time {
+    color: var(--sub);
+    font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.work-meta { margin-bottom: 6px; }
+.work aside {
+    margin-top: 12px;
+    border-inline-start: 2px solid var(--line);
+    padding-inline-start: 12px;
+    font-size: 14px;
+    color: var(--sub);
+}
+.writing-row { display: flex; gap: 20px; align-items: baseline; padding: 14px 0; font-size: 16px; border-bottom: 1px solid var(--line); }
+.writing-row time { flex-shrink: 0; }
+.portfolio .pagination { margin-top: 20px; }
+@media (max-width: 560px) {
+    .nav { line-height: 44px; }
+    .nav .logo { width: 100%; justify-content: space-between; }
+    .nav .logo a { font-size: 21px; }
+    .nav .lang-switch a { font-size: 15px; }
+    .portfolio { padding-top: 8px; }
+    .portfolio .intro p { font-size: 16px; }
+    .portfolio h3 { font-size: 18px; }
+    .writing-row { display: grid; gap: 2px; }
+    .work-links { gap: 0 16px; }
+    .work-links a, .portfolio .band a { display: inline-flex; align-items: center; min-height: 40px; }
+}
+.work aside strong { display: block; color: var(--primary); margin-bottom: 3px; }
+.work aside div { margin-top: 3px; }

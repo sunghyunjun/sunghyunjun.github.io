@@ -1,0 +1,59 @@
+{{ define "main" }}
+{{ $ko := eq .Lang "ko" }}
+<div class="portfolio">
+  <header class="intro">
+    <h1>{{ .Title }}</h1>
+    {{ partial "research_links.html" . }}
+  </header>
+  <section>
+    <div class="band"><h2>{{ cond $ko "기술 보고서" "Technical reports" }}</h2></div>
+    {{ partial "project.html" (dict "id" "cpu" "home" false) }}
+    {{ partial "project.html" (dict "id" "chunk" "home" false) }}
+  </section>
+  <section>
+    <div class="band"><h2>{{ cond $ko "학술지 논문" "Journal article" }}</h2></div>
+    <article class="work">
+      <div class="work-meta">2010 · International Journal of Bifurcation and Chaos</div>
+      <h3><a href="https://doi.org/10.1142/S0218127410027003">Antiphase Synchronization of Two Nonidentical Pendulums</a></h3>
+      <p>Il Gu Yi, Hyun Keun Lee, <strong>Sung Hyun Jun</strong>, Beom Jun Kim</p>
+      <div class="work-links">
+        <a href="https://doi.org/10.1142/S0218127410027003">DOI ↗</a>
+        <a href="https://arxiv.org/abs/1107.2491">arXiv ↗</a>
+      </div>
+    </article>
+  </section>
+  <section>
+    <div class="band"><h2>{{ cond $ko "공개 데이터" "Public data" }}</h2></div>
+    <article class="work">
+      <div class="work-meta">2021 · Kaggle</div>
+      <h3><a href="https://www.kaggle.com/datasets/sunghyunjun/vinbigdata-1024-jpg-dataset">VinBigData 1024 JPG Dataset</a></h3>
+      <p>{{ cond $ko "대회에서 제공한 흉부 X선 영상을 1024px JPG로 변환하고 병변 위치를 표시하는 상자의 좌표를 재조정했습니다." "I converted the competition’s chest radiographs to 1024px JPEGs and rescaled the bounding boxes." }}</p>
+      <div class="work-links">
+        <a href="https://www.kaggle.com/datasets/sunghyunjun/vinbigdata-1024-jpg-dataset">Kaggle ↗</a>
+        <a href="https://github.com/sunghyunjun/kaggle-vinbigdata-chest-xray-abnormalities-detection/blob/main/prepare_data.py">{{ cond $ko "변환 코드" "Conversion code" }}</a>
+      </div>
+      <aside>
+        <strong>{{ cond $ko "데이터 활용 사례" "Used in" }}</strong>
+        <a href="https://fmenegui.com/blog/system-one-xray/">Jev and GPT Decisions on Chest X-rays&nbsp;↗</a> · Felipe Dias, 2026
+      </aside>
+    </article>
+  </section>
+  <section id="kaggle-write-ups">
+    <div class="band"><h2>{{ cond $ko "Kaggle 대회 풀이" "Kaggle Write-ups" }}</h2></div>
+    <article class="work">
+      <div class="work-meta">2021 · {{ cond $ko "46위" "46th place" }}</div>
+      <h3>HPA Single Cell Image Classification</h3>
+      <div class="work-links">
+        <a href="https://www.kaggle.com/competitions/hpa-single-cell-image-classification/writeups/sunghyun-jun-46th-place-solution-simple-image-leve">{{ cond $ko "이미지 단위 다중 레이블 분류 모델로 풀기" "Simple Image Level Multilabel Classifier" }} ↗</a>
+      </div>
+    </article>
+    <article class="work">
+      <div class="work-meta">2021 · {{ cond $ko "76위" "76th place" }}</div>
+      <h3>VinBigData Chest X-ray Abnormalities Detection</h3>
+      <div class="work-links">
+        <a href="https://www.kaggle.com/competitions/vinbigdata-chest-xray-abnormalities-detection/writeups/sunghyun-jun-76th-place-solution-efficientdet">{{ cond $ko "EfficientDet으로 흉부 X선 영상에서 병변 찾기" "Detecting Chest X-ray Abnormalities with EfficientDet" }} ↗</a>
+      </div>
+    </article>
+  </section>
+</div>
+{{ end }}

@@ -1,0 +1,45 @@
+{{- $ko := eq site.Language.Lang "ko" -}}
+{{- $chunk := eq .id "chunk" -}}
+{{- $slug := cond $chunk "chunk-first" "look-ahead-teachers" -}}
+{{- $report := printf "en/papers/%s/" $slug | relURL -}}
+{{- $story := cond $chunk "posts/2026-10-04-pd-disaggregation-over-tcp/" "posts/2026-12-10-alpha-connectome-cpu-kernel/" | relLangURL -}}
+<article class="work">
+  {{ if $chunk }}
+  <div class="work-meta">{{ if .home }}LLM serving · vLLM{{ else }}2026.10 · LLM serving{{ end }}</div>
+  {{ if .home }}
+  <h3><a href="{{ $story }}">{{ cond $ko "TCP 환경에서 prefill과 decode를 분리하면 언제 이득일까?" "When does it pay to split prefill and decode over TCP?" }}</a></h3>
+  <p>{{ cond $ko "TCP로 연결한 단일 GPU 인스턴스에서 455번 실행했습니다. 4K 입력과 대화형 부하에서는 청크 크기를 조정한 복제본이 분리 구성에 밀리지 않았습니다." "I ran 455 trials on single-GPU instances connected over TCP. For the 4K and chat workloads I could compare, disaggregation never beat replicas with tuned chunk sizes." }}</p>
+  {{ else }}
+  <h3><a href="{{ $report }}">Chunk First: When Prefill–Decode Disaggregation Pays Off over TCP</a></h3>
+  <p>{{ cond $ko "단일 GPU 클라우드 인스턴스에서 측정한 결과와 긴 입력에 대한 모델 예측을 구분해 정리했습니다." "I measured serving performance on single-GPU cloud instances and built a model to predict when disaggregation pays off for longer inputs." }}</p>
+  {{ end }}
+  <div class="work-links">
+    <a href="{{ $story }}">{{ cond $ko "실험 해설" "Analysis" }}</a>
+    <a href="{{ $report }}">{{ cond $ko "초록과 PDF" "Abstract & PDF" }}</a>
+    <a href="https://github.com/sunghyunjun/pd-disaggregation-over-tcp">{{ cond $ko "코드" "Code" }}</a>
+    <a href="https://doi.org/10.5281/zenodo.23085749">{{ cond $ko "요청별 데이터" "Per-request data" }}</a>
+  </div>
+  {{ if not .home }}
+  <aside>
+    <strong>{{ cond $ko "인용 및 데이터 활용" "Cited and used in" }}</strong>
+    <a href="https://arxiv.org/pdf/2612.39025#page=9">Big Agent is Watching You&nbsp;↗</a> · arXiv, 2026
+    <div>{{ cond $ko "연구팀은 E1 데이터의 토큰 간격만으로 두 배포 구성을 구별할 수 있는지 실험했습니다." "The authors used E1 data to test whether token timing alone could distinguish two deployments." }}</div>
+  </aside>
+  {{ end }}
+  {{ else }}
+  <div class="work-meta">{{ if .home }}CPU inference · AVX-512{{ else }}2026.12 · Wunder Fund{{ end }}</div>
+  {{ if .home }}
+  <h3><a href="{{ $story }}">{{ cond $ko "CPU 코어 하나로 두 모델의 추론 시간을 줄이기" "Running two models faster on a single CPU core" }}</a></h3>
+  <p>{{ cond $ko "Alpha Connectome 채점 서버에서 같은 두 모델의 실행 시간을 52분 26초에서 37분 56초로 줄였습니다." "On the Alpha Connectome scoring server, I cut runtime for the same two models from 52m 26s to 37m 56s." }}</p>
+  {{ else }}
+  <h3><a href="{{ $report }}">Look-ahead Teachers under Period Shift</a></h3>
+  <p>{{ cond $ko "학습할 때만 미래 데이터를 보는 교사 모델을 쓰고, 다른 기간의 데이터로 검증했습니다. Alpha Connectome 대회에 혼자 참가해 1,448팀 중 49위를 기록했습니다." "I trained teachers with access to future observations and validated on a separate period. My solo entry placed 49th of 1,448 teams in Alpha Connectome." }}</p>
+  {{ end }}
+  <div class="work-links">
+    <a href="{{ $story }}">{{ cond $ko "커널 최적화" "CPU kernel" }}</a>
+    <a href="{{ "posts/2026-12-10-alpha-connectome-lookahead-teachers/" | relLangURL }}">{{ cond $ko "대회 풀이" "Solution" }}</a>
+    <a href="{{ $report }}">{{ cond $ko "기술 보고서" "Report" }}</a>
+    <a href="https://github.com/sunghyunjun/alpha-connectome-solution">{{ cond $ko "코드" "Code" }}</a>
+  </div>
+  {{ end }}
+</article>

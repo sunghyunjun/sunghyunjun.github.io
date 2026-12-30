@@ -93,5 +93,5 @@ Muon 계열은 교차검증에서 +0.0027~+0.0032로 좋았지만 기간 간 검
 
 한계도 있습니다. 최종 선택은 한 번뿐이라 어느 라벨 계열이 일반적으로 낫다는 근거로 삼기 어렵습니다. 대회 데이터는 재배포할 수 없어서 재현은 데이터를 받은 사람만 할 수 있습니다. 같은 대회에서 미래 교사의 범위를 다르게 잡은 결과가 더 공개된다면 비교해 보고 싶습니다.
 
-- 기술 보고서: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839)
+- 기술 보고서: [doi.org/10.5281/zenodo.25014839](https://doi.org/10.5281/zenodo.25014839) · [영문 초록과 PDF](/en/papers/look-ahead-teachers/)
 - 코드: [github.com/sunghyunjun/alpha-connectome-solution](https://github.com/sunghyunjun/alpha-connectome-solution)
